@@ -1,75 +1,44 @@
-<div align="center">
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=6000&lines=Hi+👋,I'm;+Mohammad+Ibrahim;" />
+</h1>
+<h3 align="center">A passionate frontend & Backend developer from Bangladesh</h3>
 
-# Hi, I'm Mohammad Ibrahim 👋
+<p align="left"> Must be insur ok ok <img src="1675284596778.jpeg" alt="ibrahim23dev" /> </p>
 
-### Full-Stack Developer · Bangladesh
+# Mohammad Ibrahim 👋
+A passionate **Frontend & Backend Developer** from Bangladesh, specializing in **MERN**, **PERN**, **Machine Learning**, **AI**, and **Deep Learning**. I focus on building scalable, high-quality applications with modern technologies.
 
-Building web applications with React, Next.js, Node.js, and modern databases.  
-Exploring machine learning, AI, and deep learning.
+## 🛠️ Skills & Technologies
+### Frontend
+![React, Next.js, HTML, CSS, Tailwind, Bootstrap, MUI](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,mui)
+### Backend
+![Node.js, Express, Laravel, Spring Boot, Flask](https://skillicons.dev/icons?i=nodejs,express,laravel,spring,flask)
+### Databases
+![MongoDB, MySQL, Firebase](https://skillicons.dev/icons?i=mongodb,mysql,firebase)
+### AI/ML
+![Python, TensorFlow, PyTorch](https://skillicons.dev/icons?i=python,tensorflow,pytorch)
+### Tools
+![Git, GitHub, VS Code, Figma](https://skillicons.dev/icons?i=git,github,vscode,figma)
 
-[Email](mailto:ibrahim.soft.dev23@gmail.com) · [GitHub](https://github.com/ibrahim23dev) · [Support my work](https://ko-fi.com/V7V4RAK9C)
+## 🚀 Projects
+- **Islamic App**: Developing a feature-rich application for Islamic content (in progress).
+- **Multi-Vendor Ecommerce**: Building a scalable platform with React and Node.js.
+- **Ecommerce Dashboard**: Enhancing admin panel functionality with MERN stack.
 
-</div>
+## 🤝 Collaboration
+- **Multi-Vendor Ecommerce**: Seeking frontend (React, Next.js) and backend (Node.js, Laravel) developers.
+- **Ecommerce Dashboard**: Looking for UI/UX designers and backend developers to improve design and functionality.
+Reach out via [email](mailto:ibrahim.soft.dev23@gmail.com) or [GitHub](https://github.com/ibrahim23dev).
 
----
+## 📊 GitHub Stats
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ibrahim23dev&theme=react&border_radius=10)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ibrahim23dev&show_icons=true&theme=react&rank_icon=github&border_radius=10)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahim23dev&langs_count=8&layout=compact&theme=react&border_radius=10)
 
-## About Me
+## 📫 Connect with Me
+- Email: [ibrahim.soft.dev23@gmail.com](mailto:ibrahim.soft.dev23@gmail.com)
+- GitHub: [ibrahim23dev](https://github.com/ibrahim23dev)
+- Support: [Buy Me a Coffee](https://ko-fi.com/V7V4RAK9C)
 
-I'm a frontend and backend developer focused on building useful, maintainable web applications.
-
-My work includes ecommerce platforms, admin dashboards, and content-driven applications. I work with the **MERN** and **PERN** stacks, with an emphasis on clear interfaces, organized backend architecture, and practical solutions.
-
-- **Currently building:** An Islamic content application
-- **Working on:** Multi-vendor ecommerce and dashboard experiences
-- **Exploring:** Machine learning and AI-powered applications
-- **Open to:** Project collaboration
-
-## Tech Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Frontend** | React, Next.js, JavaScript, HTML, CSS |
-| **UI & Styling** | Tailwind CSS, Bootstrap, Material UI |
-| **Backend** | Node.js, Express, Laravel, Spring Boot, Flask |
-| **Databases** | PostgreSQL, MongoDB, MySQL, Firebase |
-| **AI & Machine Learning** | Python, TensorFlow, PyTorch |
-| **Tools** | Git, GitHub, VS Code, Figma |
-
-## Projects in Progress
-
-### Islamic App
-An application for accessing Islamic content.
-
-**Focus:** Content organization, accessibility, and a clear reading experience.
-
-### Multi-Vendor Ecommerce
-An ecommerce platform built with React and Node.js.
-
-**Focus:** Customer shopping flows, vendor management, and backend functionality.
-
-### Ecommerce Dashboard
-An administration dashboard built with the MERN stack.
-
-**Focus:** Management workflows, interface improvements, and backend integration.
-
-## Collaboration
-
-I'm interested in collaborating on ecommerce platforms, dashboards, and useful web applications.
-
-Areas where we can work together:
-
-- **Frontend development:** React and Next.js
-- **Backend development:** Node.js and Laravel
-- **UI/UX design:** Clear interfaces and better user flows
-
-Have a project in mind? [Email me](mailto:ibrahim.soft.dev23@gmail.com).
-
----
-
-<div align="center">
-
-### Let's build something useful.
-
-[ibrahim.soft.dev23@gmail.com](mailto:ibrahim.soft.dev23@gmail.com)
-
-</div>
+## 🐍 Contributions
+![Contribution Snake](https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg)
